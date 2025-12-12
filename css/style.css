@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter", sans-serif;
+}
+
+.header-button {
+    /* background-color: #6B46FF; */
+    color: white;
+    width: 151px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+.mynav input {
+    min-width: 265px !important;
+}
+
+.search-icon {
+    position: absolute;
+    top: 7px;
+    right: 15px;
+}
+
+.header-left li a {
+    font-weight: 16px;
+    font-weight: 500;
+}
+
+.header-left img {
+    height: 44px;
+    width: 44px;
+    margin-left: 9px;
+}
+
+.nav-link {
+    color: #475467 !important;
+}
+
+.btn {
+    background-color: #6B46FF;
+    color: #fff;
+}
+
+.btn:hover {
+    background-color: rgb(107, 70, 255);
+    color: #fff;
+    box-shadow: 0px 7px 19px 0px #6B46FF66;
+
+}
+
+.main-sec-container:nth-child(1) img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.main-sec-container>div h1 {
+    font-size: 60px;
+    font-weight: 700;
+
+}
+
+.main-sec-container>div p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #475467;
+}
+
+.main-btn-top {
+    background-color: #F9F5FF;
+    color: #6B46FF;
+    font-size: 18px;
+    font-weight: 600;
+    height: 40px;
+    width: 140px;
+    margin-top: 82px;
+}
+
+.main-btn-top:hover {
+    background-color: #F9F5FF;
+    color: #6B46FF;
+}
+
+.icon-bx {
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-color: #F9F5FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.font-color {
+    color: #475467;
+}
+
+.container,
+.container-fluid,
+.container-lg,
+.container-md,
+.container-sm,
+.container-xl,
+.container-xxl {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+
+}
+
+.container-lg {
+    max-width: 1200px;
+}
+
+.footer-icon {
+    color: #475467;
+    font-size: 18px;
+}
+
+@media(max-width :992px) {
+    .main-sec-container>div h1 {
+        font-size: 50px;
+
+    }
+}
+
+@media(max-width :720px) {
+    .main-sec-container>div h1 {
+        font-size: 40px;
+
+    }
+
+    .logo-img {
+        width: 150px;
+    }
+}
+
+@media(max-width :520px) {
+
+    .logo-img {
+        width: 120px;
+    }
+}
